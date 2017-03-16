@@ -13,6 +13,7 @@ If you know how to improve this wiki or can share your examples of using the wid
 ## Documentation
 * [First steps](https://github.com/rvalitov/widgetkit-slidesetlightbox/wiki/First-steps)
 * [Lightbox mode](https://github.com/rvalitov/widgetkit-slidesetlightbox/wiki/Lightbox-mode)
+* [Media content fields](https://github.com/rvalitov/widgetkit-slidesetlightbox/wiki/Media-content-fields)
 
 ## How to contribute
 * [Improvement of the Widget](https://github.com/rvalitov/widgetkit-slidesetlightbox/wiki/Improvement-of-the-widget)
